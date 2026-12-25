@@ -1,9 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:050505,40:350008,100:ff003c&text=gonzyles&fontColor=ffffff&fontSize=55&animation=twinkling&fontAlignY=50&desc=REVERSE%20ENGINEERING%20%2F%2F%20LOW%20LEVEL%20DEV&descAlignY=72&descSize=13" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1000&color=FF003C&center=true&vCenter=true&width=600&lines=REVERSE+ENGINEERING+%2F%2F+GAME+MODDING+%2F%2F+LOW+LEVEL" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:050505,20:400008,50:ff003c,75:500010,100:050505&text=gonzyles&fontColor=ffffff&fontSize=55&animation=twinkling&fontAlignY=50&desc=REVERSE%20ENGINEERING%20%2F%2F%20LOW%20LEVEL%20DEV&descAlignY=72&descSize=13" width="100%"/>
 
 <br>
 
