@@ -1,10 +1,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:050505,20:400008,50:ff003c,75:500010,100:050505&text=gonzyles&fontColor=ffffff&fontSize=55&animation=twinkling&fontAlignY=50&desc=REVERSE%20ENGINEERING%20%2F%2F%20LOW%20LEVEL%20DEV&descAlignY=72&descSize=13" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:000000,50:333333,100:000000&text=gonzyles&fontColor=ffffff&fontSize=55&animation=twinkling&fontAlignY=50&desc=REVERSE%20ENGINEERING%20%2F%2F%20LOW%20LEVEL%20DEV&descAlignY=72&descSize=13" width="100%"/>
 
-<br>
-
+</div>
 `student` · `developer` · `reverse engineer`
 
 <img src="https://skillicons.dev/icons?i=rust,c,cpp,python,cs,fsharp,go,lua,linux,bash,git&theme=dark"/>
