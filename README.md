@@ -1,7 +1,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=150&color=0:000000,100:8b0000&text=gonzyles&fontColor=ff003c&fontSize=50&animation=fadeIn&fontAlignY=55&desc=REVERSE%20ENGINEERING%20%2F%20LOW%20LEVEL%20DEV&descAlignY=75&descSize=12" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:050505,40:350008,100:ff003c&text=gonzyles&fontColor=ffffff&fontSize=55&animation=twinkling&fontAlignY=50&desc=REVERSE%20ENGINEERING%20%2F%2F%20LOW%20LEVEL%20DEV&descAlignY=72&descSize=13" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1000&color=FF003C&center=true&vCenter=true&width=600&lines=REVERSE+ENGINEERING+%2F%2F+GAME+MODDING+%2F%2F+LOW+LEVEL" />
 
 <br>
 
@@ -10,6 +12,8 @@
 <img src="https://skillicons.dev/icons?i=rust,c,cpp,python,cs,fsharp,go,lua,linux,bash,git&theme=dark"/>
 
 <br><br>
+
+<img src="https://raw.githubusercontent.com/gonz4les-wq/gonz4les-wq/output/github-contribution-grid-snake-dark.svg" width="100%"/>
 
 ### `> projects`
 
@@ -29,10 +33,8 @@
 
 <br><br>
 
-<p>
 <i>"Cheating is in our nature."</i>
-</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b0000,100:000000&height=70&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff003c,50:350008,100:050505&height=100&section=footer"/>
 
 </div>
